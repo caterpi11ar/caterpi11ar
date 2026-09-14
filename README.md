@@ -29,5 +29,3 @@ Indie developer passionate about building AI-powered tools that solve real probl
 | 🔔 | **[CC Notify](https://github.com/caterpi11ar/cc-notify)** | Notification manager for AI CLI tools — built with Tauri, React & Rust | [![GitHub stars](https://img.shields.io/github/stars/caterpi11ar/cc-notify?style=social)](https://github.com/caterpi11ar/cc-notify) |
 | 📋 | **[Lingobar](https://github.com/caterpi11ar/lingobar)** | A macOS menu bar clipboard translator built with SwiftUI and AppKit | [![GitHub stars](https://img.shields.io/github/stars/caterpi11ar/lingobar?style=social)](https://github.com/caterpi11ar/lingobar) |
 | 💬 | **[WeChat Generator](https://wechat.caterpi11ar.com/)** | Online WeChat screenshot generator | [![GitHub stars](https://img.shields.io/github/stars/caterpi11ar/wechat-online?style=social)](https://github.com/caterpi11ar/wechat-online) |
-
-> **2026 Goal:** Build 20 AI-powered apps this year — `5 / 20` completed
