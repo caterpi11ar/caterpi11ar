@@ -6,26 +6,3 @@
     <a href="mailto:daiqin1046@gmail.com">mail</a>
   </samp>
 </p>
-
-## 👋 About Me
-
-Indie developer passionate about building AI-powered tools that solve real problems.  
-
----
-
-<!-- AI 应用合集 -->
-
-## 🤖 Projects
-
-<p>
-  <em>Turning ideas into AI-powered products, one deploy at a time.</em><br>
-  <em>Every tool here is built with AI, for real-world use.</em>
-</p>
-
-| | Name | Description | Stars |
-|---|---------|-------------|-------|
-| <img src="https://raw.githubusercontent.com/caterpi11ar/assets/main/logo/locusify.png" width="32" height="32"> | **[Locusify](https://locusify.cn/)** | upload photos to auto-generate visual route maps and smooth highlight vlogs | [![GitHub stars](https://img.shields.io/github/stars/caterpi11ar/locusify?style=social)](https://github.com/caterpi11ar/locusify) |
-| 🦷 | **[Dentic](https://github.com/caterpi11ar/dentic)** | Build a lifelong brushing habit the scientific way | [![GitHub stars](https://img.shields.io/github/stars/caterpi11ar/dentic?style=social)](https://github.com/caterpi11ar/dentic) |
-| 🔔 | **[CC Notify](https://github.com/caterpi11ar/cc-notify)** | Notification manager for AI CLI tools — built with Tauri, React & Rust | [![GitHub stars](https://img.shields.io/github/stars/caterpi11ar/cc-notify?style=social)](https://github.com/caterpi11ar/cc-notify) |
-| 📋 | **[Lingobar](https://github.com/caterpi11ar/lingobar)** | A macOS menu bar clipboard translator built with SwiftUI and AppKit | [![GitHub stars](https://img.shields.io/github/stars/caterpi11ar/lingobar?style=social)](https://github.com/caterpi11ar/lingobar) |
-| 💬 | **[WeChat Generator](https://wechat.caterpi11ar.com/)** | Online WeChat screenshot generator | [![GitHub stars](https://img.shields.io/github/stars/caterpi11ar/wechat-online?style=social)](https://github.com/caterpi11ar/wechat-online) |
